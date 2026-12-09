@@ -2,8 +2,9 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
 const text = "Friday, 5 PM: the hotfix ships; the weekend goes on-call.";
+const characterCount = Array.from(text).length;
 
-if (text.length < 1 || text.length > 100 || /[\r\n]/.test(text)) {
+if (characterCount < 1 || characterCount > 100 || /[\r\n]/.test(text)) {
   throw new Error("Entry must be a single line of 1 to 100 characters.");
 }
 
