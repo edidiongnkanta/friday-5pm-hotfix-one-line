@@ -4,7 +4,7 @@ import { join } from "node:path";
 const text = "Friday, 5 PM: the hotfix ships; the weekend enters incident response.";
 const characterCount = Array.from(text).length;
 
-if (characterCount < 1 || characterCount > 100 || /[\r\n]/.test(text)) {
+if (characterCount < 1 || characterCount > 100 || /[\r\n\u2028\u2029]/.test(text)) {
   throw new Error("Entry must be a single line of 1 to 100 characters.");
 }
 
