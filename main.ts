@@ -1,7 +1,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
-const text = "Friday, 5 PM: the hotfix ships; the weekend goes on-call.";
+const text = "Friday, 5 PM: the hotfix ships; the weekend enters incident response.";
 const characterCount = Array.from(text).length;
 
 if (characterCount < 1 || characterCount > 100 || /[\r\n]/.test(text)) {
